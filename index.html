@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#210b16" />
+<title>For Aarzu — A little piece of my heart</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+:root{--bg:#170810;--wine:#4b132b;--rose:#e9a5ba;--gold:#d9b77a;--cream:#f7e9e6;--muted:#c7aeb7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at top,#3b1426 0%,#170810 60%);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}button{font:inherit;cursor:pointer}.screen{min-height:100svh;display:grid;place-items:center;padding:24px}.intro{position:fixed;inset:0;z-index:10;background:radial-gradient(ellipse at 50% 30%,#60223d,#1b0912 68%);display:grid;place-items:center;text-align:center;padding:24px;transition:opacity .9s,visibility .9s}.intro.hide{opacity:0;visibility:hidden}.intro-inner{max-width:650px}.tiny{letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;color:var(--gold)}.intro h1{font-family:'Playfair Display',serif;font-size:clamp(2.8rem,10vw,6rem);line-height:1.04;margin:18px 0;color:#f8e6eb}.intro h1 span{font-style:italic;color:var(--rose)}.intro p{color:#e0c6d0;max-width:480px;margin:18px auto 26px;line-height:1.8}.open-btn,.music-btn{border:1px solid var(--gold);border-radius:999px;background:transparent;color:var(--cream);padding:13px 24px;transition:.25s}.open-btn:hover,.music-btn:hover{background:var(--gold);color:#1b0912}.heart{font-size:2.1rem;color:#e78eae;animation:pulse 1.8s infinite;margin:18px 0}@keyframes pulse{50%{transform:scale(1.2);opacity:.7}}.wrap{max-width:980px;margin:auto;padding:22px 18px 70px}.topline{text-align:center;padding:24px 0 10px}.topline h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,7vw,4.3rem);margin:12px 0;color:#f4dce4}.topline h2 em{color:var(--rose);font-weight:500}.topline .sub{color:var(--muted);letter-spacing:.08em}.music-row{display:flex;justify-content:center;margin:22px 0 34px}.music-btn{display:inline-flex;gap:9px;align-items:center}.note{color:var(--gold)}.hero-photo{position:relative;border-radius:26px;overflow:hidden;max-height:680px;box-shadow:0 20px 60px #0008}.hero-photo img{display:block;width:100%;max-height:680px;object-fit:cover;filter:saturate(.9)}.photo-caption{position:absolute;bottom:0;left:0;right:0;padding:42px 22px 22px;background:linear-gradient(transparent,#170810cc);font-family:'Playfair Display',serif;font-size:1.25rem}.letter{margin:42px auto;max-width:720px;border:1px solid #754052;border-radius:24px;background:#2b101c99;padding:clamp(20px,5vw,42px);box-shadow:0 12px 45px #0004}.letter .dear{font-family:'Playfair Display',serif;color:var(--rose);font-size:1.5rem}.letter p{line-height:1.95;color:#f0dfe5;font-size:1.02rem}.promise{margin:28px 0;padding:20px;border-left:2px solid var(--gold);background:#411b2c80;color:#f3d9e2;font-style:italic;line-height:1.8}.gallery-title{text-align:center;font-family:'Playfair Display',serif;font-size:2rem;color:#f2dce5;margin:55px 0 18px}.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.gallery figure{margin:0;border-radius:16px;overflow:hidden;background:#29101b;position:relative}.gallery img{width:100%;height:320px;object-fit:cover;display:block}.gallery figure:nth-child(3){grid-column:1/-1}.gallery figure:nth-child(3) img{height:420px}.gallery figcaption{padding:12px 14px;color:#d9b8c5;font-size:.9rem}.his{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:36px 0}.his-card{border:1px solid #6c3b50;border-radius:18px;overflow:hidden;background:#2a101c}.his-card img{width:100%;height:300px;object-fit:cover;display:block}.his-card p{padding:14px;margin:0;text-align:center;color:#e4c8d3;line-height:1.7}.final{text-align:center;padding:38px 10px 20px}.final .big{font-family:'Playfair Display',serif;color:var(--rose);font-size:clamp(1.8rem,6vw,3.5rem);line-height:1.2}.final p{color:#e3c7d2;line-height:1.8}.signature{font-family:'Playfair Display',serif;color:var(--gold);font-size:1.4rem;margin-top:24px}.floating{position:fixed;right:15px;bottom:15px;z-index:4;border-radius:100px;border:1px solid #a56b84;background:#2c1020d9;color:#f7e9e6;padding:12px 16px;backdrop-filter:blur(6px)}footer{text-align:center;color:#957783;font-size:.8rem;padding:20px}
+@media(max-width:600px){.gallery{grid-template-columns:1fr 1fr}.gallery img{height:230px}.gallery figure:nth-child(3) img{height:310px}.his{grid-template-columns:1fr}.his-card img{height:360px}.wrap{padding-left:14px;padding-right:14px}.letter{margin:30px auto}.hero-photo img{max-height:580px}}
+</style>
+</head>
+<body>
+<div class="intro" id="intro">
+  <div class="intro-inner">
+    <div class="tiny">A little surprise, made with love</div>
+    <div class="heart">♡</div>
+    <h1>For <span>Aarzu</span></h1>
+    <p>Ek chhota sa page… par ismein jo likha hai, woh mere dil ki sabse badi baat hai. Isse kholna, meri jaan. ❤️</p>
+    <button class="open-btn" id="open">Open your surprise ✨</button>
+  </div>
+</div>
+<main class="wrap">
+  <header class="topline">
+    <div class="tiny">The day my favourite person was born</div>
+    <h2>Happy Birthday,<br><em>Adv. Aarzu Ansari</em> ✨</h2>
+    <div class="sub">Meri jaan • Meri dua • Mera sukoon</div>
+  </header>
+  <div class="music-row"><button class="music-btn" id="music"><span class="note">♫</span><span id="musicText">Play our song</span></button></div>
+  <audio id="song" src="song.mp3" preload="none" loop></audio>
+  <section class="hero-photo"><img src="photos/aarzu-1.jpg" alt="Aarzu"><div class="photo-caption">Tumhari muskurahat… meri favourite jagah hai. ♡</div></section>
+  <section class="letter">
+    <div class="dear">Meri Aarzu,</div>
+    <p>Happy Birthday meri jaan. ❤️</p>
+    <p>Aaj tumhara birthday hai, lekin sach kahun toh tum meri zindagi mein aayi ho tab se har aam din bhi thoda khaas lagne laga hai. Tum sirf meri mohabbat nahi, meri duaon ka woh hissa ho jise main har roz Allah se aur behtar, aur khush dekhne ki dua karta hoon.</p>
+    <p>Adv. Aarzu Ansari—tum apne sapne poore karo, apni pehchaan aur apni kamyabi se duniya ko dikhao ki tum kitni strong aur khoobsurat rooh ho. Main chahta hoon tumhari aankhon mein khushi ho, dil mein sukoon ho, aur zindagi tumhe woh sab de jiske tum haqdar ho.</p>
+    <div class="promise">“Aaj maine tumse jo waada kiya hai, woh sirf alfaaz nahi: shaadi se pehle hum apni boundaries ka khayal rakhenge. Main tumhare saath izzat, sabr aur sachchai se chalna chahta hoon. Long drives, chhoti trips, chai, hasi, baatein aur yaadein—bas tumhara saath, aur ek aisa pyaar jo tumhe hamesha safe, respected aur khush mehsoos karaye.”</div>
+    <p>Jab kabhi din mushkil ho, ya tum thak jao, toh yaad rakhna: tumhe har waqt perfect hone ki zaroorat nahi. Tum jaise ho, waise hi mere liye bahut precious ho. Main tumhe har din samajhne, tumhari baat sunne, tumhare saath grow karne aur tumhari khushi mein khush rehne ki koshish karunga.</p>
+    <p>Allah tumhari har achhi dua qubool kare, tumhari raahon ko roshan kare, tumhe sehat, kamyabi, izzat, sukoon aur bepanah khushiyan de. Aur agar Allah ne chaha, toh hum apni baaki zindagi ek dusre ka haath thaam kar, ek dusre ke liye rehmat aur khushi ban kar guzarenge.</p>
+    <p>Happy Birthday, meri jaan. Aaj, kal, aur har us din jo abhi aana baaki hai—meri dua tumhare saath hai. ❤️</p>
+  </section>
+  <h3 class="gallery-title">Little moments, big feelings 📸</h3>
+  <section class="gallery">
+    <figure><img src="photos/aarzu-2.jpg" alt="Aarzu under night lights"><figcaption>My favourite view, even under the night sky.</figcaption></figure>
+    <figure><img src="photos/aarzu-3.jpg" alt="Aarzu in her outfit"><figcaption>Elegance, but make it Aarzu.</figcaption></figure>
+    <figure><img src="photos/aarzu-4.jpg" alt="Aarzu smiling in a mirror selfie"><figcaption>That smile I could never get tired of. ♡</figcaption></figure>
+  </section>
+  <section class="his">
+    <div class="his-card"><img src="photos/shanawaaz.jpg" alt="Shanawaaz"><p>From the one who wants to make more beautiful memories with you.</p></div>
+    <div class="his-card"><img src="photos/aarzu-1.jpg" alt="Aarzu"><p>To my birthday girl—may your world always be full of light.</p></div>
+  </section>
+  <section class="final">
+    <div class="big">Tum khush raho.<br>Bas meri sabse badi dua yahi hai. 🤍</div>
+    <p>With all my heart, all my duas, and all the love I have.</p>
+    <div class="signature">— Er. Shanawaaz Saifi</div>
+  </section>
+</main>
+<button class="floating" id="top">↑ Back to top</button>
+<footer>Made with love, just for Aarzu. ♡</footer>
+<script>
+const intro=document.getElementById('intro');document.getElementById('open').addEventListener('click',()=>{intro.classList.add('hide');window.scrollTo({top:0,behavior:'smooth'});});
+const audio=document.getElementById('song'),btn=document.getElementById('music'),label=document.getElementById('musicText');btn.addEventListener('click',async()=>{if(audio.paused){try{await audio.play();label.textContent='Pause our song';}catch(e){label.textContent='Add song.mp3 first';}}else{audio.pause();label.textContent='Play our song';}});
+document.getElementById('top').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
